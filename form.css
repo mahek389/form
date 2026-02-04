@@ -1,0 +1,75 @@
+body {
+    background: #ccc;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Full paper page */
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    background: white;
+    margin: 20px auto;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+/* Bill section */
+.bill {
+    margin-top: 30px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    height: 40px;
+}
+
+th {
+    background: #f2f2f2;
+}
+
+.desc {
+    width: 75%;
+}
+
+.amt {
+    width: 25%;
+    text-align: right;
+}
+
+/* Total row */
+.total td {
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    text-align: center;
+}
+
+
+
+  
